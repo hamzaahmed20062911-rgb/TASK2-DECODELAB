@@ -1,0 +1,13 @@
+{
+  "name": "decodelabs-project2-backend-api",
+  "version": "1.0.0",
+  "description": "Project 2 - Backend API Development (DecodeLabs Industrial Training Kit)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
